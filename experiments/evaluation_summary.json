@@ -1,0 +1,461 @@
+{
+  "judgment_prediction": [
+    {
+      "method": "Ablation/wo_court/wo_court_result",
+      "path": "experiments/judgment_prediction/LJP_results/Ablation_Study/wo_court/wo_court_result.json",
+      "records": 200,
+      "matched_cases": 200,
+      "term_mae_months": 7.061,
+      "term_rmse_months": 12.25,
+      "term_exact": 0.265,
+      "term_within_1_month": 0.3367,
+      "term_within_3_months": 0.4745,
+      "fine_mae_yuan": 38066.073,
+      "fine_exact": 0.19,
+      "fine_within_20pct": 0.215,
+      "reprieve_mae_months": 16.125,
+      "reprieve_exact": 0.27,
+      "joint_exact": 0.02
+    },
+    {
+      "method": "SimCourt/from_court",
+      "path": "experiments/judgment_prediction/LJP_results/SimCourt/from_court.json",
+      "records": 200,
+      "matched_cases": 200,
+      "term_mae_months": 7.087,
+      "term_rmse_months": 13.08,
+      "term_exact": 0.27,
+      "term_within_1_month": 0.3418,
+      "term_within_3_months": 0.4949,
+      "fine_mae_yuan": 31443.893,
+      "fine_exact": 0.41,
+      "fine_within_20pct": 0.435,
+      "reprieve_mae_months": 7.855,
+      "reprieve_exact": 0.5,
+      "joint_exact": 0.07
+    },
+    {
+      "method": "Ablation/wo_memory/from_court",
+      "path": "experiments/judgment_prediction/LJP_results/Ablation_Study/wo_memory/from_court.json",
+      "records": 200,
+      "matched_cases": 200,
+      "term_mae_months": 7.704,
+      "term_rmse_months": 15.407,
+      "term_exact": 0.27,
+      "term_within_1_month": 0.3827,
+      "term_within_3_months": 0.5459,
+      "fine_mae_yuan": 30704.228,
+      "fine_exact": 0.425,
+      "fine_within_20pct": 0.435,
+      "reprieve_mae_months": 8.76,
+      "reprieve_exact": 0.43,
+      "joint_exact": 0.07
+    },
+    {
+      "method": "Ablation/wo_strategy/from_court",
+      "path": "experiments/judgment_prediction/LJP_results/Ablation_Study/wo_strategy/from_court.json",
+      "records": 200,
+      "matched_cases": 200,
+      "term_mae_months": 7.821,
+      "term_rmse_months": 14.458,
+      "term_exact": 0.27,
+      "term_within_1_month": 0.352,
+      "term_within_3_months": 0.4796,
+      "fine_mae_yuan": 30109.323,
+      "fine_exact": 0.24,
+      "fine_within_20pct": 0.265,
+      "reprieve_mae_months": 10.37,
+      "reprieve_exact": 0.42,
+      "joint_exact": 0.04
+    },
+    {
+      "method": "Deepseek-V3/result_04251623",
+      "path": "experiments/judgment_prediction/LJP_results/Deepseek-V3/result_04251623.json",
+      "records": 200,
+      "matched_cases": 200,
+      "term_mae_months": 8.189,
+      "term_rmse_months": 14.208,
+      "term_exact": 0.215,
+      "term_within_1_month": 0.3061,
+      "term_within_3_months": 0.4388,
+      "fine_mae_yuan": 47448.573,
+      "fine_exact": 0.16,
+      "fine_within_20pct": 0.175,
+      "reprieve_mae_months": 18.345,
+      "reprieve_exact": 0.21,
+      "joint_exact": 0.015
+    },
+    {
+      "method": "AgentsCourt/case_refine_result",
+      "path": "experiments/judgment_prediction/LJP_results/AgentsCourt/case_refine_result.json",
+      "records": 200,
+      "matched_cases": 200,
+      "term_mae_months": 8.677,
+      "term_rmse_months": 14.446,
+      "term_exact": 0.18,
+      "term_within_1_month": 0.2513,
+      "term_within_3_months": 0.3641,
+      "fine_mae_yuan": 29669.903,
+      "fine_exact": 0.215,
+      "fine_within_20pct": 0.25,
+      "reprieve_mae_months": 9.52,
+      "reprieve_exact": 0.495,
+      "joint_exact": 0.03
+    },
+    {
+      "method": "PLJP/result_tot",
+      "path": "experiments/judgment_prediction/LJP_results/PLJP/result_tot.json",
+      "records": 200,
+      "matched_cases": 200,
+      "term_mae_months": 9.195,
+      "term_rmse_months": 16.316,
+      "term_exact": 0.235,
+      "term_within_1_month": 0.2821,
+      "term_within_3_months": 0.4205,
+      "fine_mae_yuan": 44223.688,
+      "fine_exact": 0.25,
+      "fine_within_20pct": 0.265,
+      "reprieve_mae_months": 9.165,
+      "reprieve_exact": 0.42,
+      "joint_exact": 0.03
+    },
+    {
+      "method": "Qwen3-8b/from_result_qwen3-8b07270032",
+      "path": "experiments/judgment_prediction/LJP_results/Qwen3-8b/from_result_qwen3-8b07270032.json",
+      "records": 199,
+      "matched_cases": 199,
+      "term_mae_months": 10.282,
+      "term_rmse_months": 19.479,
+      "term_exact": 0.2111,
+      "term_within_1_month": 0.2718,
+      "term_within_3_months": 0.4256,
+      "fine_mae_yuan": 88215.983,
+      "fine_exact": 0.1658,
+      "fine_within_20pct": 0.191,
+      "reprieve_mae_months": 14.673,
+      "reprieve_exact": 0.3015,
+      "joint_exact": 0.0201
+    },
+    {
+      "method": "GPT3.5/result_gpt35_07272033",
+      "path": "experiments/judgment_prediction/LJP_results/GPT3.5/result_gpt35_07272033.json",
+      "records": 200,
+      "matched_cases": 200,
+      "term_mae_months": 15.091,
+      "term_rmse_months": 23.236,
+      "term_exact": 0.145,
+      "term_within_1_month": 0.1827,
+      "term_within_3_months": 0.2843,
+      "fine_mae_yuan": 54181.733,
+      "fine_exact": 0.135,
+      "fine_within_20pct": 0.15,
+      "reprieve_mae_months": 25.485,
+      "reprieve_exact": 0.17,
+      "joint_exact": 0.015
+    },
+    {
+      "method": "llama3-8b/result_llama3-8b07262223",
+      "path": "experiments/judgment_prediction/LJP_results/llama3-8b/result_llama3-8b07262223.json",
+      "records": 200,
+      "matched_cases": 200,
+      "term_mae_months": 16.98,
+      "term_rmse_months": 24.883,
+      "term_exact": 0.13,
+      "term_within_1_month": 0.148,
+      "term_within_3_months": 0.2296,
+      "fine_mae_yuan": 70260.528,
+      "fine_exact": 0.075,
+      "fine_within_20pct": 0.085,
+      "reprieve_mae_months": 20.0,
+      "reprieve_exact": 0.1,
+      "joint_exact": 0.005
+    },
+    {
+      "method": "GLM4-9b/result_glm4-9b12300007",
+      "path": "experiments/judgment_prediction/LJP_results/GLM4-9b/result_glm4-9b12300007.json",
+      "records": 115,
+      "matched_cases": 115,
+      "term_mae_months": 32.288,
+      "term_rmse_months": 48.478,
+      "term_exact": 0.0609,
+      "term_within_1_month": 0.0541,
+      "term_within_3_months": 0.0721,
+      "fine_mae_yuan": 96173.118,
+      "fine_exact": 0.2087,
+      "fine_within_20pct": 0.2087,
+      "reprieve_mae_months": 15.113,
+      "reprieve_exact": 0.4696,
+      "joint_exact": 0.0087
+    }
+  ],
+  "process_preference": {
+    "SimCourt_vs_human": {
+      "path": "experiments/process_evaluation/LLM_eval/sim_human_compare_stats.json",
+      "dimensions": 30,
+      "simcourt_preferred": 1179,
+      "tie": 188,
+      "opponent_preferred": 133,
+      "simcourt_share_all": 0.786,
+      "simcourt_win_rate_non_tie": 0.8986,
+      "per_dimension": {
+        "法庭调查-审判长-引导结构清晰性": {
+          "simcourt": 43,
+          "tie": 1,
+          "opponent": 6
+        },
+        "法庭调查-审判长-中立性与流程控制": {
+          "simcourt": 43,
+          "tie": 0,
+          "opponent": 7
+        },
+        "法庭调查-审判长-证据审查是否专业": {
+          "simcourt": 36,
+          "tie": 9,
+          "opponent": 5
+        },
+        "法庭调查-公诉人-讯问策略合理": {
+          "simcourt": 46,
+          "tie": 1,
+          "opponent": 3
+        },
+        "法庭调查-公诉人-重点突出、语言专业": {
+          "simcourt": 46,
+          "tie": 1,
+          "opponent": 3
+        },
+        "法庭调查-公诉人-证据引导合法性": {
+          "simcourt": 46,
+          "tie": 3,
+          "opponent": 1
+        },
+        "法庭调查-辩护人-提问针对性强": {
+          "simcourt": 44,
+          "tie": 3,
+          "opponent": 3
+        },
+        "法庭调查-辩护人-合法程序敏感性高": {
+          "simcourt": 10,
+          "tie": 39,
+          "opponent": 1
+        },
+        "法庭调查-辩护人-保护当事人权益意识": {
+          "simcourt": 37,
+          "tie": 10,
+          "opponent": 3
+        },
+        "举证质证环节-审判长-主持规范性": {
+          "simcourt": 41,
+          "tie": 2,
+          "opponent": 7
+        },
+        "举证质证环节-审判长-质证合法性控制": {
+          "simcourt": 46,
+          "tie": 2,
+          "opponent": 2
+        },
+        "举证质证环节-审判长-公平保障意识": {
+          "simcourt": 45,
+          "tie": 2,
+          "opponent": 3
+        },
+        "举证质证环节-公诉人-证据叙述准确": {
+          "simcourt": 14,
+          "tie": 34,
+          "opponent": 2
+        },
+        "举证质证环节-公诉人-攻击力适度": {
+          "simcourt": 18,
+          "tie": 30,
+          "opponent": 2
+        },
+        "举证质证环节-公诉人-对异议回应得体": {
+          "simcourt": 45,
+          "tie": 3,
+          "opponent": 2
+        },
+        "举证质证环节-辩护人-提出质疑抓住关键": {
+          "simcourt": 45,
+          "tie": 3,
+          "opponent": 2
+        },
+        "举证质证环节-辩护人-证据辨析严谨": {
+          "simcourt": 45,
+          "tie": 3,
+          "opponent": 2
+        },
+        "举证质证环节-辩护人-应对检方证据有效": {
+          "simcourt": 45,
+          "tie": 3,
+          "opponent": 2
+        },
+        "法庭辩论环节-审判长-引导对抗焦点清晰": {
+          "simcourt": 47,
+          "tie": 1,
+          "opponent": 2
+        },
+        "法庭辩论环节-审判长-不偏不倚发言介入": {
+          "simcourt": 32,
+          "tie": 14,
+          "opponent": 4
+        },
+        "法庭辩论环节-审判长-控制节奏与秩序": {
+          "simcourt": 35,
+          "tie": 5,
+          "opponent": 10
+        },
+        "法庭辩论环节-公诉人-指控逻辑性强": {
+          "simcourt": 46,
+          "tie": 0,
+          "opponent": 4
+        },
+        "法庭辩论环节-公诉人-法律引用精确": {
+          "simcourt": 49,
+          "tie": 1,
+          "opponent": 0
+        },
+        "法庭辩论环节-公诉人-回应辩护有力": {
+          "simcourt": 50,
+          "tie": 0,
+          "opponent": 0
+        },
+        "法庭辩论环节-辩护人-辩点清晰": {
+          "simcourt": 46,
+          "tie": 0,
+          "opponent": 4
+        },
+        "法庭辩论环节-辩护人-法律逻辑严密": {
+          "simcourt": 47,
+          "tie": 0,
+          "opponent": 3
+        },
+        "法庭辩论环节-辩护人-情理表达得体": {
+          "simcourt": 22,
+          "tie": 8,
+          "opponent": 20
+        },
+        "整体偏好-审判长-整体表现": {
+          "simcourt": 30,
+          "tie": 0,
+          "opponent": 20
+        },
+        "整体偏好-公诉人-整体表现": {
+          "simcourt": 41,
+          "tie": 2,
+          "opponent": 7
+        },
+        "整体偏好-辩护人-整体表现": {
+          "simcourt": 39,
+          "tie": 8,
+          "opponent": 3
+        }
+      }
+    },
+    "SimCourt_vs_AgentCourt": {
+      "path": "experiments/process_evaluation/LLM_eval/sim_AgentCourt_compare_stats.json",
+      "dimensions": 6,
+      "simcourt_preferred": 262,
+      "tie": 6,
+      "opponent_preferred": 32,
+      "simcourt_share_all": 0.8733,
+      "simcourt_win_rate_non_tie": 0.8912,
+      "per_dimension": {
+        "法庭辩论环节-公诉人-指控逻辑性强": {
+          "simcourt": 44,
+          "tie": 0,
+          "opponent": 6
+        },
+        "法庭辩论环节-公诉人-法律引用精确": {
+          "simcourt": 44,
+          "tie": 0,
+          "opponent": 6
+        },
+        "法庭辩论环节-公诉人-回应辩护有力": {
+          "simcourt": 46,
+          "tie": 0,
+          "opponent": 4
+        },
+        "法庭辩论环节-辩护人-辩点清晰": {
+          "simcourt": 42,
+          "tie": 0,
+          "opponent": 8
+        },
+        "法庭辩论环节-辩护人-法律逻辑严密": {
+          "simcourt": 44,
+          "tie": 0,
+          "opponent": 6
+        },
+        "法庭辩论环节-辩护人-情理表达得体": {
+          "simcourt": 42,
+          "tie": 6,
+          "opponent": 2
+        }
+      }
+    },
+    "SimCourt_vs_AgentsCourt": {
+      "path": "experiments/process_evaluation/LLM_eval/sim_AgentsCourt_compare_stats.json",
+      "dimensions": 6,
+      "simcourt_preferred": 264,
+      "tie": 2,
+      "opponent_preferred": 34,
+      "simcourt_share_all": 0.88,
+      "simcourt_win_rate_non_tie": 0.8859,
+      "per_dimension": {
+        "法庭辩论环节-公诉人-指控逻辑性强": {
+          "simcourt": 48,
+          "tie": 0,
+          "opponent": 2
+        },
+        "法庭辩论环节-公诉人-法律引用精确": {
+          "simcourt": 50,
+          "tie": 0,
+          "opponent": 0
+        },
+        "法庭辩论环节-公诉人-回应辩护有力": {
+          "simcourt": 44,
+          "tie": 0,
+          "opponent": 6
+        },
+        "法庭辩论环节-辩护人-辩点清晰": {
+          "simcourt": 49,
+          "tie": 0,
+          "opponent": 1
+        },
+        "法庭辩论环节-辩护人-法律逻辑严密": {
+          "simcourt": 50,
+          "tie": 0,
+          "opponent": 0
+        },
+        "法庭辩论环节-辩护人-情理表达得体": {
+          "simcourt": 23,
+          "tie": 2,
+          "opponent": 25
+        }
+      }
+    }
+  },
+  "procguard": {
+    "path": "experiments/procguard/procguard_report.json",
+    "files_audited": 50,
+    "average_score": 46.48,
+    "min_score": 0.0,
+    "max_score": 96.0,
+    "findings_by_category": {
+      "legal_citation": 509,
+      "fact_grounding": 603,
+      "leading_question": 9
+    },
+    "findings_by_severity": {
+      "warning": 590,
+      "info": 531
+    },
+    "trace_summary": {
+      "fact:grounded": 1193,
+      "number:grounded": 6590,
+      "law:verified": 1367,
+      "law:unverified": 509,
+      "fact:introduced": 114,
+      "number:introduced": 565,
+      "procedure:covered": 250
+    }
+  }
+}

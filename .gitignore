@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# PyCharm / IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database / logs
+*.log
+*.sqlite3
+*.db
